@@ -7,55 +7,54 @@
 \usepackage[portuguese]{babel}
 \usepackage{graphicx}
 \usepackage{geometry}
-\geometry{margin=2cm}
+\geometry{margin=2.5cm}
 
-\title{Exposição de Trabalho: Detecção de Deepfake de Áudio}
+\title{Introdução ao LaTeX}
 \author{Gonçalo Candeias Amaro}
-\date{Dezenovembro de 2026}
+\date{Dezembro de 2026}
 
 \begin{document}
 
-\begin{titlepage}
-  \thispagestyle{empty}
-  \centering
-  \vspace*{1.0cm}
-  \includegraphics[width=0.30\textwidth]{ipbeja_logo.png}\par
-  \vspace{1.2cm}
-  {\large Instituto Politécnico de Beja\par}
-  {\large Escola Superior de Tecnologia e Gestão\par}
-  {\large Mestrado em Engenharia de Cibersegurança e Cibercrime\par}
-  \vspace{0.8cm}
-  {\large Introdução à Investigação e Comunicação em Ciência (IICC)\par}
-  \vfill
-  {\LARGE\bfseries Exposição de Trabalho: Detecção de Deepfake de Áudio\par}
-  \vspace{0.5cm}
-  {\large Actividade 05 -- IICC\par}
-  \vfill
-  {\large Gonçalo Candeias Amaro\par}
-  \vspace{0.5cm}
-  {\large Beja\par}
-  {\large 2026\par}
-\end{titlepage}
-
+\maketitle
 
 \begin{abstract}
-Este trabalho apresenta uma análise da literatura científica sobre detecção de deepfake de áudio, focando nos desafios de generalização cross-dataset. Revisão sistemática conduzida segundo o protocolo PRISMA 2020 sobre 37 estudos identifica que a Taxa de Erro de Igualdade (EER) in-domain próxima de 1\% degrada para 27\%-34\% em conjuntos out-of-distribution \cite{li2025,zhang2025}.
+Documento de demonstração para a atividade 3 da aula ``Breve Introdução ao
+LaTeX'': um artigo mínimo com título, resumo, secções e referências geradas
+a partir de um ficheiro \texttt{.bib} externo.
 \end{abstract}
 
 \section{Introdução}
-A geração de fala sintética tornou-se acessível o suficiente para viabilizar fraudes e desinformação, intensificando a necessidade de detectores robustos de deepfake de áudio \cite{chauhan2025}.
 
-\section{Base de Dados e Protocolo}
-Seguindo o protocolo PRISMA 2020, incluíram-se estudos que decompõem a queda de desempenho atribuindo-a à diferença de distribuição entre corpora \cite{castro2026}.
+LaTeX é um sistema de tipografia construído sobre o TeX, destinado a produzir
+documentos com aparência consistente e independente da máquina onde são
+compilados. Em vez de descrever a posição de cada carácter no papel, o autor
+descreve a estrutura do documento e o sistema aplica as regras de tipografia.
 
-\section{Achados Principais}
-Estudos que decompõem a queda de desempenho atribuem-na sobretudo à diferença de distribuição entre corpora, e não à dificuldade intrínseca do alvo: EER in-domain próxima de 1\% degrada para 27\%-34\% em conjuntos out-of-distribution.
+\section{Estrutura do documento}
 
-\section{Discussão}
-A comparabilidade é comprometida por inconsistências de protocolos e métricas \cite{castro2026}. Nenhuma das estratégias consultadas resolve o gargalo isoladamente.
+Um documento LaTeX tem duas partes: o preamble, antes de \texttt{\textbackslash begin\{document\}},
+e o corpo, entre \texttt{\textbackslash begin\{document\}} e \texttt{\textbackslash end\{document\}}.
 
-\section{Conclusões}
-Propõe-se uma agenda para protocolos cross-corpus padronizados.
+\begin{itemize}
+  \item \texttt{\textbackslash documentclass[opções]\{classe\}} declara a classe e as opções do documento;
+  \item os pacotes carregados com \texttt{\textbackslash usepackage} adicionam funções;
+  \item no corpo, \texttt{\textbackslash maketitle} imprime título, autor e data.
+\end{itemize}
+
+O ambiente \texttt{abstract} produz o resumo, e as secções são criadas com
+\texttt{\textbackslash section\{...\}}.
+
+\section{Conteúdo}
+
+O texto escreve-se de forma corrido; as quebras de linha e de parágrafo são
+ignoradas na saída final. Listas são feitas com \texttt{itemize} ou
+\texttt{enumerate}, e as secções aninhadas usam \texttt{subsection} e
+\texttt{subsubsection}.
+
+\section{Referências}
+
+As referências deste documento vêm do ficheiro \texttt{bibliografia.bib}, que é
+lido pelo BibTeX e impresso no fim do documento \cite{knuth1984,goossens1994,oetiker1995}.
 
 \nocite{*}
 \bibliographystyle{plain}

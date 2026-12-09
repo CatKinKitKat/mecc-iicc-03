@@ -9,13 +9,13 @@ Quatro pastas, uma por atividade avaliada. Cada uma compila de forma independent
 
 ```
 mecc-iicc-03/
-├── atividade_3/  main.tex  main.pdf  ipbeja_logo.png
-├── atividade_5/  main.tex  main.pdf  ipbeja_logo.png
+├── atividade_3/  main.tex  main.pdf  bibliografia.bib
+├── atividade_5/  main.tex  main.pdf  bibliografia.bib
 ├── atividade_6/  main.tex  main.pdf  ipbeja_logo.png
 └── atividade_7/  main.tex  main.pdf  bibliografia.bib  ipbeja_logo.png  zotero_export.bib.bak
 ```
 
-Cada documento começa por uma folha de rosto (capa) com o logótipo da IPBeja, o instituto, a escola, o mestrado, a unidade curricular, o título, a atividade, o autor e Beja/2026 — pelo mesmo modelo da atividade 02.
+As atividades 6 e 7 começam por uma folha de rosto (capa) com o logótipo da IPBeja, o instituto, a escola, o mestrado, a unidade curricular, o título, a atividade, o autor e Beja/2026 — pelo mesmo modelo da atividade 02. As atividades 3 e 5 são demonstrações de conteúdo neutro (sem tema científico), como o enunciado pede: o ficheiro `.bib` serve apenas como dados para o BibTeX imprimir.
 
 ## Atividades
 
