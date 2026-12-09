@@ -43,7 +43,7 @@ Todas as atividades usam uma `bibliografia.bib` externa, referenciada no `main.t
 
 O `.tex` e o `.bib` que depende dele ficam na mesma pasta.
 
-As atividades 3 a 7 são demonstrações de conteúdo neutro (sem tema científico): o `bibliografia.bib` é apenas o dado que o BibTeX/Biber imprime.
+As atividades 3 a 7 são demonstrações de conteúdo neutro (sem tema científico): o `bibliografia.bib` é a exportação do Zotero pedida na atividade — registos que não correspondem ao tema — e serve apenas como dado para o BibTeX/Biber imprimir.
 
 ## Notas
 

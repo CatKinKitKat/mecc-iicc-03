@@ -44,11 +44,11 @@
 \begin{abstract}
 Documento de demonstração para a atividade 7 da aula ``Breve Introdução ao
 LaTeX'': um artigo mínimo cuja bibliografia é gerada com biblatex e Biber a
-partir de uma biblioteca exportada do Zotero para BibTeX.
+partir de uma biblioteca exportada do Zotero para BibTeX. A bibliografia é essa mesma exportação e os registos não correspondem ao tema deste documento de demonstração.
 \end{abstract}
 
 \section{Introdução}
-LaTeX é um sistema de tipografia construído sobre o TeX \textcite{goossens1994}.
+LaTeX é um sistema de tipografia construído sobre o TeX .
 Este documento mostra um artigo mínimo com título, resumo, secções e uma lista
 de referências gerada automaticamente.
 
@@ -60,15 +60,17 @@ O preamble declara a classe e carrega os pacotes, e o corpo vai entre
   \item \texttt{\textbackslash usepackage\{pacote\}};
   \item \texttt{\textbackslash maketitle} para o título, autor e data.
 \end{itemize}
-A referência básica sobre a linguagem está em \textcite{oetiker1995}.
+A referência básica sobre a linguagem está em .
 
 \section{Conteúdo}
-O texto é escrito de forma corrido, com secções e listas \cite{knuth1984}. Para
-gráficos e imagens usa-se o pacote \texttt{graphicx} \textcite{goossens1999}.
+O texto é escrito de forma corrido, com secções e listas . Para
+gráficos e imagens usa-se o pacote \texttt{graphicx} .
 
 \section{Conclusões}
 A separação entre conteúdo e formatação é o ponto central do sistema: o autor
 descreve a estrutura e o LaTeX aplica as regras de tipografia.
+
+\nocite{*}
 
 \printbibliography
 
