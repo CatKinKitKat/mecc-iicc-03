@@ -1,0 +1,8 @@
+.DS_Store
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.run.xml
+*.synctex.gz

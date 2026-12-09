@@ -1,0 +1,48 @@
+# IICC — Aula 3 (3 Nov 2026): Breve Introdução ao LaTeX
+
+Atividades avaliadas da Aula 3 da unidade curricular **Introdução à Ciência da Computação (IICC)**,
+Mestrado em Engenharia de Segurança Informática.
+
+## Estrutura
+
+Quatro pastas, uma por atividade avaliada. Cada uma compila de forma independente:
+
+```
+mecc-iicc-03/
+├── atividade_3/  main.tex  main.pdf
+├── atividade_5/  main.tex  main.pdf
+├── atividade_6/  main.tex  main.pdf
+└── atividade_7/  main.tex  main.pdf  bibliografia.bib  zotero_export.bib.bak
+```
+
+## Atividades
+
+| Atividade | Classe | Características |
+|---|---|---|
+| **3** | `article` | A4, 11 pt, 1 coluna; título inline (`\maketitle`); `abstract`; secções; `thebibliography` |
+| **5** | `article` | Igual à 3, com `twocolumn` (duas colunas) |
+| **6** | `report` | Com capítulos, 2 secções por capítulo; referências sem numeração; `\bibname` = Referências |
+| **7** | `article` | biblatex (`style=ieee`) + Biber a partir de `bibliografia.bib` (4 artigos citados) |
+
+## Compilação
+
+XeLaTeX (XeTeX) + Biber. UTF-8 seguro: não se usam `inputenc`/`fontenc`.
+
+```sh
+# atividades 3, 5, 6
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+
+# atividade 7 (usa biber)
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+biber main
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+xelatex -interaction=nonstopmode -halt-on-error main.tex
+```
+
+O `.tex` e o `.bib` que depende dele ficam na mesma pasta.
+
+## Notas
+
+- A aula excluiu matemática (`$...$`).
+- A entrega é um ZIP com as 4 pastas (3, 5, 6, 7); o prazo indicado no enunciado é 5 de janeiro (confirmar no Moodle).

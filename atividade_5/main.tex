@@ -1,0 +1,43 @@
+% XeLaTeX (XeTeX) — UTF-8 safe
+% Atividade 5: article em duas colunas (versão da atividade 3 com opção twocolumn)
+\documentclass[11pt,a4paper,twocolumn]{article}
+
+\usepackage[portuguese]{babel}
+\usepackage{geometry}
+\geometry{margin=2cm}
+
+\title{Exposição de Trabalho: Detecção de Deepfake de Áudio}
+\author{Gonçalo Candeias Amaro}
+\date{Dezenovembro de 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Este trabalho apresenta uma análise da literatura científica sobre detecção de deepfake de áudio, focando nos desafios de generalização cross-dataset. Revisão sistemática conduzida segundo o protocolo PRISMA 2020 sobre 37 estudos identifica que a Taxa de Erro de Igualdade (EER) in-domain próxima de 1\% degrada para 27\%-34\% em conjuntos out-of-distribution.
+\end{abstract}
+
+\section{Introdução}
+A geração de fala sintética tornou-se acessível o suficiente para viabilizar fraudes e desinformação, intensificando a necessidade de detectores robustos de deepfake de áudio.
+
+\section{Base de Dados e Protocolo}
+Seguindo o protocolo PRISMA 2020, incluíram-se estudos que decompõem a queda de desempenho atribuindo-a à diferença de distribuição entre corpora.
+
+\section{Achados Principais}
+Estudos que decompõem a queda de desempenho atribuem-na sobretudo à diferença de distribuição entre corpora, e não à dificuldade intrínseca do alvo: EER in-domain próxima de 1\% degrada para 27\%-34\% em conjuntos out-of-distribution.
+
+\section{Discussão}
+A comparabilidade é comprometida por inconsistências de protocolos e métricas. Nenhuma das estratégias consultadas resolve o gargalo isoladamente.
+
+\section{Conclusões}
+Propõe-se uma agenda para protocolos cross-corpus padronizados.
+
+\begin{thebibliography}{9}
+\bibitem{castro2026} J. V. F. d. Castro, P. L. S. Rocha, J. P. d. O. Lima, A. J. G. d. Azambuja, L. B. Oliveira e A. d. S. Soares, ``Audio and Voice Deepfake Detection: a Survey on Cross-Dataset Generalization Bottlenecks,'' em \textit{Encontro Nacional de Inteligência Artificial e Computacional (ENIAC)}, SBC, out. 2026, pp. 3346--3357.
+\bibitem{chauhan2025} S. Chauhan, K. Sethi e A. Anand, ``Audio Deepfakes Detection: A Comprehensive Literature Review of Voice Cloning Fraud Detection Techniques,'' em \textit{2025 IEEE 3rd International Symposium on Sustainable Energy, Signal Processing and Cybersecurity}, nov. 2025, pp. 1--5.
+\bibitem{li2025} M. Li, Y. Ahmadiadli e X.-P. Zhang, ``A Survey on Speech Deepfake Detection,'' \textit{ACM Computing Surveys}, vol. 57, n. 7, 2025, art. 165:1--38.
+\bibitem{zhang2025} B. Zhang, H. Cui, V. Nguyen e M. Whitty, ``Audio Deepfake Detection: What Has Been Achieved and What Lies Ahead,'' \textit{Sensors}, vol. 25, n. 7, 2025, art. 1989.
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,49 @@
+% XeLaTeX (XeTeX) + biber — UTF-8 safe
+% Atividade 7: biblatex + bibliografia do Zotero (4 artigos)
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[portuguese]{babel}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{csquotes}
+
+\usepackage[style=ieee]{biblatex}
+\addbibresource{bibliografia.bib}
+
+\title{Exposição de Trabalho: Detecção de Deepfake de Áudio}
+\author{Gonçalo Candeias Amaro}
+\date{Dezenovembro de 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Este trabalho apresenta uma análise da literatura científica sobre detecção de deepfake de áudio, focando nos desafios de generalização cross-dataset. A bibliografia é gerada automaticamente com biblatex e Biber a partir de uma biblioteca do Zotero exportada em BibTeX.
+\end{abstract}
+
+\section{Introdução}
+A geração de fala sintética tornou-se acessível o suficiente para viabilizar fraudes e desinformação, intensificando a necessidade de detectores robustos de deepfake de áudio.
+
+\section{Literatura}
+% Castro et al. (2026)
+A revisão sistemática de \textcite{Castro_Rocha_Lima_Azambuja_Oliveira_Soares_2026} investiga as limitações de generalização cross-dataset em detectores de deepfake de áudio e voz, com 37 estudos incluídos.
+
+% Chauhan et al. (2025)
+\textcite{Chauhan_Sethi_Anand_2025} apresenta uma visão geral das técnicas de detecção, desde pistas espectrais e prosódicas manuais até métodos de deep learning e auto-supervisionados, avaliados em conjuntos padronizados como ASVspoof e ADD.
+
+% Li et al. (2025)
+\textcite{Li_Ahmadiadli_Zhang_2025} analisa mais de 200 artigos publicados até março de 2024, cobrindo cada componente do pipeline de detecção.
+
+% Zhang et al. (2025)
+\textcite{Zhang_Cui_Nguyen_Whitty_2025} oferece uma visão abrangente dos avanços recentes na detecção de deepfake de áudio, incluindo métodos fundamentais de geração, revisão de conjuntos de dados, abordagens de detecção e temas emergentes.
+
+\section{Discussão}
+A comparabilidade é comprometida por inconsistências de protocolos e métricas. Nenhuma das estratégias consultadas resolve o gargalo isoladamente.
+
+\section{Conclusões}
+Propõe-se uma agenda para protocolos cross-corpus padronizados.
+
+\printbibliography
+
+\end{document}
