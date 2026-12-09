@@ -24,7 +24,7 @@ As atividades 6 e 7 começam por uma folha de rosto (capa) com o logótipo da IP
 | **3** | `article` | A4, 11 pt, 1 coluna; título inline (`\maketitle`); `abstract`; secções; referências em `bibliografia.bib` (BibTeX) |
 | **5** | `article` | Igual à 3, com `twocolumn` (duas colunas); referências em `bibliografia.bib` (BibTeX) |
 | **6** | `report` | Com capítulos, 2 secções por capítulo; referências em `bibliografia.bib` (BibTeX), sem numeração; `\bibname` = Referências |
-| **7** | `article` | biblatex (`style=ieee`) + Biber a partir de `bibliografia.bib` (4 artigos citados) |
+| **7** | `article` | biblatex (`style=ieee`) + Biber a partir de `bibliografia.bib` (4 entradas citadas) |
 
 ## Compilação
 
@@ -42,6 +42,8 @@ Todas as atividades usam uma `bibliografia.bib` externa, referenciada no `main.t
 (`\bibliography{...}` no BibTeX, `\addbibresource{...}` no biblatex).
 
 O `.tex` e o `.bib` que depende dele ficam na mesma pasta.
+
+As atividades 3 a 7 são demonstrações de conteúdo neutro (sem tema científico): o `bibliografia.bib` é apenas o dado que o BibTeX/Biber imprime.
 
 ## Notas
 

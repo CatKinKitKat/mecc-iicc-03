@@ -11,9 +11,9 @@
 
 \addto\captionsportuguese{\renewcommand{\bibname}{Referências}}
 
-\title{Exposição de Trabalho: Detecção de Deepfake de Áudio}
+\title{Introdução ao LaTeX}
 \author{Gonçalo Candeias Amaro}
-\date{Dezenovembro de 2026}
+\date{Dezembro de 2026}
 
 \begin{document}
 
@@ -29,7 +29,7 @@
   \vspace{0.8cm}
   {\large Introdução à Investigação e Comunicação em Ciência (IICC)\par}
   \vfill
-  {\LARGE\bfseries Exposição de Trabalho: Detecção de Deepfake de Áudio\par}
+  {\LARGE\bfseries Introdução ao LaTeX\par}
   \vspace{0.5cm}
   {\large Actividade 06 -- IICC\par}
   \vfill
@@ -39,51 +39,51 @@
   {\large 2026\par}
 \end{titlepage}
 
-
-\begin{abstract}
-Este trabalho apresenta uma análise da literatura científica sobre detecção de deepfake de áudio, focando nos desafios de generalização cross-dataset. Revisão sistemática conduzida segundo o protocolo PRISMA 2020 sobre 37 estudos identifica que a Taxa de Erro de Igualdade (EER) in-domain próxima de 1\% degrada para 27\%-34\% em conjuntos out-of-distribution.
-\end{abstract}
-
 \chapter{Introdução}
 \label{cap:introducao}
 
 \section{Contexto}
-A geração de fala sintética tornou-se acessível o suficiente para viabilizar fraudes e desinformação, intensificando a necessidade de detectores robustos de deepfake de áudio.
+LaTeX é um sistema de tipografia construído sobre o TeX, destinado a produzir
+documentos com aparência consistente e independente da máquina onde são
+compilados \cite{goossens1994}.
 
 \section{Objetivo}
-Analisar a literatura científica sobre detecção de deepfake de áudio, focando nos desafios de generalização cross-dataset, segundo o protocolo PRISMA 2020.
+Demonstrar, num documento único, a estrutura mínima de um artigo em LaTeX:
+título, secções, listas e uma lista de referências lida de um ficheiro
+\texttt{.bib} externo.
 
-\chapter{Metodologia}
-\label{cap:metodologia}
+\chapter{Estrutura do documento}
+\label{cap:estrutura}
 
-\section{Protocolo de Revisão}
-Revisão sistemática conduzida segundo o protocolo PRISMA 2020.
+\section{Preamble}
+O preamble fica antes de \texttt{\textbackslash begin\{document\}} e contém a
+classe, as opções e os pacotes:
 
-\section{Periódicos e Base de Dados}
-Todas as fontes provêm de artigos académicos recentes. A bibliografia é gerada com BibTeX.
+\begin{itemize}
+  \item \texttt{\textbackslash documentclass[opções]\{classe\}} declara a classe;
+  \item \texttt{\textbackslash usepackage\{pacote\}} adiciona funções;
+  \item comandos de configuração, como as margens.
+\end{itemize}
 
-\chapter{Achados}
-\label{cap:achados}
+\section{Corpo do documento}
+O corpo vai entre \texttt{\textbackslash begin\{document\}} e
+\texttt{\textbackslash end\{document\}}. Neste bloco se escreve o texto, as
+secções e as listas \cite{knuth1984,oetiker1995}.
 
-\section{Taxa de Erro de Igualdade}
-A EER in-domain próxima de 1\% degrada para 27\%-34\% em conjuntos out-of-distribution.
+\chapter{Referências}
+\label{cap:referencias}
 
-\section{Estratégias de Mitigação}
-Front-ends auto-supervisionados e diversificação de dados são as estratégias mais consistentemente associadas a ganhos.
+\section{Ficheiro de referências}
+As referências deste documento vêm do ficheiro \texttt{bibliografia.bib}, lido
+pelo BibTeX \cite{knuth1984,goossens1994,oetiker1995}.
 
-\chapter{Discussão e Conclusões}
-\label{cap:discussao}
-
-\section{Comparabilidade}
-A comparabilidade é comprometida por inconsistências de protocolos e métricas.
-
-\section{Previsto}
-Propõe-se uma agenda para protocolos cross-corpus padronizados.
+\section{Formato da lista}
+A lista é impressa sem numeração, com o título ``Referências'' e sem rótulos
+numerados aos itens.
 
 \makeatletter
 \renewcommand\@biblabel[1]{}
 \makeatother
-\nocite{*}
 \bibliographystyle{plain}
 \bibliography{bibliografia}
 
