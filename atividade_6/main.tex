@@ -4,7 +4,7 @@
 % ---------------------------------------------------------------------------
 % Atividade 06 — IICC (Aula 3, 3 Nov 2026)
 % Autor: Gonçalo Candeias Amaro (n.º 17440, ORCID 0009-0006-6643-7047)
-% Engine: XeLaTeX (XeTeX) + Biber — UTF-8 nativo, sem inputenc/fontenc
+% Engine: XeLaTeX (XeTeX) — UTF-8 nativo, sem inputenc/fontenc
 % Classe report, com capítulos; referências sem numeração.
 % Compilar: xelatex -interaction=nonstopmode -halt-on-error main.tex (duas passadas)
 % ---------------------------------------------------------------------------
@@ -87,6 +87,9 @@ A comparabilidade é comprometida por inconsistências de protocolos e métricas
 \section{Previsto}
 Propõe-se uma agenda para protocolos cross-corpus padronizados.
 
+\makeatletter
+\renewcommand\@biblabel[1]{}
+\makeatother
 \begin{thebibliography}{9}
 \bibitem{castro2026} J. V. F. d. Castro, P. L. S. Rocha, J. P. d. O. Lima, A. J. G. d. Azambuja, L. B. Oliveira e A. d. S. Soares, ``Audio and Voice Deepfake Detection: a Survey on Cross-Dataset Generalization Bottlenecks,'' em \textit{Encontro Nacional de Inteligência Artificial e Computacional (ENIAC)}, SBC, out. 2026, pp. 3346--3357.
 \bibitem{chauhan2025} S. Chauhan, K. Sethi e A. Anand, ``Audio Deepfakes Detection: A Comprehensive Literature Review of Voice Cloning Fraud Detection Techniques,'' em \textit{2025 IEEE 3rd International Symposium on Sustainable Energy, Signal Processing and Cybersecurity}, nov. 2025, pp. 1--5.
