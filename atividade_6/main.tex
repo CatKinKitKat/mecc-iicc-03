@@ -3,6 +3,7 @@
 \documentclass[11pt,a4paper]{report}
 
 \usepackage[portuguese]{babel}
+\usepackage{graphicx}
 \usepackage{geometry}
 \geometry{margin=2.5cm}
 
@@ -14,7 +15,28 @@
 
 \begin{document}
 
-\maketitle
+\begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \vspace*{1.0cm}
+  \includegraphics[width=0.30\textwidth]{ipbeja_logo.png}\par
+  \vspace{1.2cm}
+  {\large Instituto Politécnico de Beja\par}
+  {\large Escola Superior de Tecnologia e Gestão\par}
+  {\large Mestrado em Engenharia de Cibersegurança e Cibercrime\par}
+  \vspace{0.8cm}
+  {\large Introdução à Investigação e Comunicação em Ciência (IICC)\par}
+  \vfill
+  {\LARGE\bfseries Exposição de Trabalho: Detecção de Deepfake de Áudio\par}
+  \vspace{0.5cm}
+  {\large Actividade 06 -- IICC\par}
+  \vfill
+  {\large Gonçalo Candeias Amaro\par}
+  \vspace{0.5cm}
+  {\large Beja\par}
+  {\large 2026\par}
+\end{titlepage}
+
 
 \begin{abstract}
 Este trabalho apresenta uma análise da literatura científica sobre detecção de deepfake de áudio, focando nos desafios de generalização cross-dataset. Revisão sistemática conduzida segundo o protocolo PRISMA 2020 sobre 37 estudos identifica que a Taxa de Erro de Igualdade (EER) in-domain próxima de 1\% degrada para 27\%-34\% em conjuntos out-of-distribution.
