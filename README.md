@@ -21,9 +21,9 @@ Cada documento começa por uma folha de rosto (capa) com o logótipo da IPBeja, 
 
 | Atividade | Classe | Características |
 |---|---|---|
-| **3** | `article` | A4, 11 pt, 1 coluna; título inline (`\maketitle`); `abstract`; secções; `thebibliography` |
-| **5** | `article` | Igual à 3, com `twocolumn` (duas colunas) |
-| **6** | `report` | Com capítulos, 2 secções por capítulo; referências sem numeração; `\bibname` = Referências |
+| **3** | `article` | A4, 11 pt, 1 coluna; título inline (`\maketitle`); `abstract`; secções; referências em `bibliografia.bib` (BibTeX) |
+| **5** | `article` | Igual à 3, com `twocolumn` (duas colunas); referências em `bibliografia.bib` (BibTeX) |
+| **6** | `report` | Com capítulos, 2 secções por capítulo; referências em `bibliografia.bib` (BibTeX), sem numeração; `\bibname` = Referências |
 | **7** | `article` | biblatex (`style=ieee`) + Biber a partir de `bibliografia.bib` (4 artigos citados) |
 
 ## Compilação
@@ -31,16 +31,15 @@ Cada documento começa por uma folha de rosto (capa) com o logótipo da IPBeja, 
 XeLaTeX (XeTeX) + Biber. UTF-8 seguro: não se usam `inputenc`/`fontenc`.
 
 ```sh
-# atividades 3, 5, 6
-xelatex -interaction=nonstopmode -halt-on-error main.tex
-xelatex -interaction=nonstopmode -halt-on-error main.tex
+# atividades 3, 5, 6 (BibTeX)
+xelatex main.tex && bibtex main && xelatex main.tex && xelatex main.tex
 
-# atividade 7 (usa biber)
-xelatex -interaction=nonstopmode -halt-on-error main.tex
-biber main
-xelatex -interaction=nonstopmode -halt-on-error main.tex
-xelatex -interaction=nonstopmode -halt-on-error main.tex
+# atividade 7 (biblatex + Biber)
+xelatex main.tex && biber main && xelatex main.tex && xelatex main.tex
 ```
+
+Todas as atividades usam uma `bibliografia.bib` externa, referenciada no `main.tex`
+(`\bibliography{...}` no BibTeX, `\addbibresource{...}` no biblatex).
 
 O `.tex` e o `.bib` que depende dele ficam na mesma pasta.
 
